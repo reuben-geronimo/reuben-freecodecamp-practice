@@ -8,7 +8,7 @@ def create_character(character_name, strength, intelligence, charisma):
         return 'The character should have a name'
     if len(character_name) > 10:
         return 'The character name is too long'
-    if character_name.find(' ') != -1:
+    if ' ' in character_name:
         return 'The character name should not contain spaces'
     if not isinstance(strength, int) or not isinstance(intelligence, int) or not isinstance(charisma, int):
         return 'All stats should be integers'
@@ -25,6 +25,6 @@ def create_character(character_name, strength, intelligence, charisma):
 
     return f'{character_name}\n{strength_stat}\n{intelligence_stat}\n{charisma_stat}'
 
-#print(create_character('ren', 4, 2, 1))
+print(create_character('ren', 4, 2, 1))
 
 
